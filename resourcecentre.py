@@ -27,6 +27,11 @@ def count_available(items):
             count = count + 1
     return count
 
+def print_header(message):
+    print("")
+    print("==============================================")
+    print(message)
+    print("==============================================")
 
 def menu():
     x = -1
